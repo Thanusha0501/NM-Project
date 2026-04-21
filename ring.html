@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Rings</h2>
+
+<div class="container">
+
+  <div class="card">
+    <img src="image/ring1.jpg">
+    <h3>Bloom Diamond Ring</h3>
+    <p>₹299</p>
+    <button onclick="add('Bloom Diamond Ring',299)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/ring2.jpg">
+    <h3>The Felicityelle Ring</h3>
+    <p>₹349</p>
+    <button onclick="add('The Felicityelle Ring',349)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/ring3.jpg">
+    <h3>Minimalist Diamond 18K Gold Ring</h3>
+    <p>₹199</p>
+    <button onclick="add('Minimalist Diamond 18K Gold Ring',199)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/ring4.jpg">
+    <h3>Petite Bloom Diamond Ring</h3>
+    <p>₹249</p>
+    <button onclick="add('Petite Bloom Diamond Ring',249)">Add to Cart</button>
+  </div>
+
+   <div class="card">
+    <img src="image/ring5.jpg">
+    <h3>Linear Stone Men's Ring</h3>
+    <p>₹149</p>
+    <button onclick="add('Linear Stone Men's Ring',149)">Add to Cart</button>
+  </div>
+
+   <div class="card">
+    <img src="image/ring6.jpg">
+    <h3>Gold band ring</h3>
+    <p>₹399</p>
+    <button onclick="add('Gold band ring',399)">Add to Cart</button>
+  </div>
+
+   <div class="card">
+    <img src="image/ring7.jpg">
+    <h3> Diamond Silver Ring</h3>
+    <p>₹549</p>
+    <button onclick="add(' Diamond Silver Ring',549)">Add to Cart</button>
+  </div>
+  
+</div>
+
+<br>
+<a href="index.html">⬅ Back to Home</a> |
+<a href="cart.html">Go to Cart</a>
+
+<script>
+function add(name,price){
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart.push({name,price});
+  localStorage.setItem("cart",JSON.stringify(cart));
+  alert("Added to cart");
+}
+</script>
+
+</body>
+</html>

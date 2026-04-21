@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Beads Bracelet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Beads Bracelet</h2>
+
+<div class="container">
+
+  <div class="card">
+    <img src="image/bracelet1.jpg">
+    <h3>Purple crystal Bracelet </h3>
+    <p>₹249</p>
+    <button onclick="add('Purple crystal Bracelet',249)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/bracelet2.jpg">
+    <h3>Blue with white beads Bracelet</h3>
+    <p>₹279</p>
+    <button onclick="add('Blue with white beads Bracelet ',279)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/bracelet3.jpg">
+    <h3>Purple Bracelet with Butterfly charm</h3>
+    <p>₹299</p>
+    <button onclick="add('Purple Bracelet with Butterfly charm',299)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/bracelet4.jpg">
+    <h3>Purple Bracelet with flower charm</h3>
+    <p>₹329</p>
+    <button onclick="add('Purple Bracelet with flower charm',329)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/bracelet5.jpg">
+    <h3>Pink Bracelet </h3>
+    <p>₹329</p>
+    <button onclick="add('Pink Bracelet ',329)">Add to Cart</button>
+  </div>
+
+</div>
+
+<br>
+<a href="index.html">⬅ Back to Home</a> |
+<a href="cart.html">Go to Cart</a>
+
+<script>
+function add(name, price){
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart.push({name, price});
+  localStorage.setItem("cart", JSON.stringify(cart));
+  alert("Added to cart");
+}
+</script>
+
+</body>
+</html>

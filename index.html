@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Shine Craft</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h2>Shine Craft</h2>
+  <a href="cart.html" style="color:white;">Cart</a>
+</header>
+
+<h1>Categories</h1>
+
+<div class="container">
+
+  <!-- Chains -->
+  <div class="card" onclick="go('chain.html')">
+    <img src="image/chain.jpg" alt="Chains">
+    <h3>Chains</h3>
+  </div>
+
+  <!-- Rings -->
+  <div class="card" onclick="go('ring.html')">
+    <img src="image/ring.jpg" alt="Rings">
+    <h3>Rings</h3>
+  </div>
+
+  <!-- Bracelet -->
+  <div class="card" onclick="go('bracelet.html')">
+    <img src="image/bracelet.jpg" alt="Bracelet">
+    <h3>Beads Bracelets</h3>
+  </div>
+
+  <!-- Bangles -->
+  <div class="card" onclick="go('bangle.html')">
+    <img src="image/bangles.jpg" alt="Bangles">
+    <h3>Thread Bangles</h3>
+  </div>
+
+</div>
+
+<script>
+function go(page){
+  window.location.href = page;
+}
+</script>
+
+</body>
+</html>

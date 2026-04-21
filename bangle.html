@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Thread Bangles</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Thread Bangles Collection</h2>
+
+<div class="container">
+
+  <div class="card">
+    <img src="image/bangles1.jpg">
+    <h3>Purple thread Bangles </h3>
+    <p>₹199</p>
+    <button onclick="add('Purple thread Bangles',199)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/bangles2.jpg">
+    <h3>Blue thread Bangles</h3>
+    <p>₹199</p>
+    <button onclick="add('Blue thread Bangles',199)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/bangles3.jpg">
+    <h3>Green with Gold Bangles</h3>
+    <p>₹219</p>
+    <button onclick="add('Green with gold Bangles',219)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/bangles4.jpg">
+    <h3>Green thread Bangles</h3>
+    <p>₹249</p>
+    <button onclick="add('Green thread Bangles',249)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/bangles5.jpg">
+    <h3>Green with rose Bangles</h3>
+    <p>₹299</p>
+    <button onclick="add('Green with pink Bangles 5',299)">Add to Cart</button>
+  </div>
+
+</div>
+
+<br>
+<a href="index.html">⬅ Back to Home</a> |
+<a href="cart.html">Go to Cart</a>
+
+<script>
+function add(name, price){
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart.push({name, price});
+  localStorage.setItem("cart", JSON.stringify(cart));
+  alert("Added to cart");
+}
+</script>
+
+</body>
+</html>

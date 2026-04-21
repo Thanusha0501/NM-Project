@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chains Collection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Chains </h2>
+
+<div class="container">
+
+  <div class="card">
+    <img src="image/chain1.jpg">
+    <h3>Floral Pendant Necklace</h3>
+    <p>₹699</p>
+    <button onclick="add('Floral Pendant Necklace',499)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/chain2.jpg">
+    <h3>Double Ring Chain Pendant</h3>
+    <p>₹599</p>
+    <button onclick="add('Double Ring Chain Pendant',599)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/chain3.jpg">
+    <h3>Solstice Sterling Silver Necklace</h3>
+    <p>₹399</p>
+    <button onclick="add('Solstice Sterling Silver Necklace',399)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/chain4.jpg">
+    <h3>Heart Necklace</h3>
+    <p>₹449</p>
+    <button onclick="add('Heart Necklace',449)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/chain5.jpg">
+    <h3>Necklace </h3>
+    <p>₹499</p>
+    <button onclick="add('Necklace',449)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/chain6.jpg">
+    <h3>Infinity Necklace</h3>
+    <p>₹249</p>
+    <button onclick="add('Infinity Necklace',449)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/chain7.jpg">
+    <h3>Butterfly Necklace</h3>
+    <p>₹349</p>
+    <button onclick="add('Butterfly Necklace',449)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="image/chain8.jpg">
+    <h3>Silver box chain</h3>
+    <p>₹549</p>
+    <button onclick="add('Silver box chain',449)">Add to Cart</button>
+  </div>
+
+<div class="card">
+    <img src="image/chain9.jpg">
+    <h3>Curb chain</h3>
+    <p>₹649</p>
+    <button onclick="add('Curb chain',449)">Add to Cart</button>
+  </div>
+
+<div class="card">
+    <img src="image/chain10.jpg">
+    <h3>Figaro chain</h3>
+    <p>₹799</p>
+    <button onclick="add('Figaro chain',449)">Add to Cart</button>
+  </div>
+
+</div>
+
+<br>
+<a href="index.html">⬅ Back to Home</a> |
+<a href="cart.html">Go to Cart</a>
+
+<script>
+function add(name,price){
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  cart.push({name,price});
+  localStorage.setItem("cart",JSON.stringify(cart));
+  alert("Added to cart");
+}
+</script>
+
+</body>
+</html>

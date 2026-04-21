@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Checkout</h2>
+
+<input placeholder="Name"><br><br>
+<input placeholder="Address"><br><br>
+<input placeholder="Phone"><br><br>
+
+<button onclick="order()">Place Order</button>
+
+<script>
+function order(){
+  localStorage.removeItem("cart");
+  window.location = "success.html";
+}
+</script>
+
+</body>
+</html>
